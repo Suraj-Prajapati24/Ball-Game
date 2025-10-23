@@ -1,0 +1,60 @@
+body {
+    /* width: 100vw; */
+    height: 100vh;
+    display: flex ;
+    background-color: rgb(230, 127, 216);
+    justify-content: center;
+    align-items: center; 
+    /* overflow: hidden; */
+}
+
+.play-ground {
+    height: 500px;
+    width: 800px;
+    background-color: aqua;
+    border: 1px black solid;
+    position: relative;
+}
+
+.ball {
+    height: 50px;
+    width: 50px;
+    background-color: brown;
+    border-radius: 50%;
+    /* margin-top: 500px; */
+    position: absolute;
+    bottom: 50px;
+    transform: translateY(100%);
+}
+ 
+.lives {
+    position: fixed;
+    top: 20px;
+    right: 360px;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: aliceblue;
+    padding : 10px 20px;
+    border-radius: 30px;
+}
+.points {
+    position: fixed;
+    top: 20px;
+    left: 360px;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: aliceblue;
+    padding : 10px 20px;
+    border-radius: 30px;
+}
+.start {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: aliceblue;
+    padding : 10px 30px;
+    border-radius: 30px;
+    border: none;
+}
